@@ -1,0 +1,10 @@
+pandas==2.2.3
+numpy>=1.26.0
+scikit-learn==1.6.1
+joblib>=1.4.0
+matplotlib>=3.9.0
+Flask==3.1.0
+streamlit==1.44.1
+playwright==1.51.0
+# Opsional untuk arah pengembangan lanjutan MK Machine Learning (Hybrid CNN):
+# tensorflow==2.18.0

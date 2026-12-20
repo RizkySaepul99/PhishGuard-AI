@@ -1,0 +1,16 @@
+{
+  "positive_class": "phishing (label 0)",
+  "total_test_samples": 44119,
+  "precision_phishing": 0.9976,
+  "recall_phishing": 0.9906,
+  "f1_score_phishing": 0.9941,
+  "false_positive_rate": 0.0015,
+  "confusion_matrix": {
+    "TP_phishing": 16897,
+    "FN_phishing": 161,
+    "FP_legitimate": 40,
+    "TN_legitimate": 27021
+  },
+  "target_recall_phishing": 0.95,
+  "meets_recall_target_95pct": true
+}

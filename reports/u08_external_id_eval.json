@@ -1,0 +1,378 @@
+{
+  "scope": "External text-only evaluation on 40 legitimate Indonesian URLs (zero network requests)",
+  "total_urls": 40,
+  "false_positives": 8,
+  "true_negatives": 32,
+  "external_fpr": 0.2,
+  "external_fpr_pct": 20.0,
+  "breakdown_by_group": {
+    ".ac.id": {
+      "total": 10,
+      "fp": 3,
+      "tn": 7
+    },
+    ".go.id": {
+      "total": 10,
+      "fp": 2,
+      "tn": 8
+    },
+    ".co.id": {
+      "total": 10,
+      "fp": 3,
+      "tn": 7
+    },
+    ".com/.id": {
+      "total": 10,
+      "fp": 0,
+      "tn": 10
+    }
+  },
+  "breakdown_by_path": {
+    "root_only": {
+      "total": 35,
+      "fp": 3,
+      "tn": 32
+    },
+    "with_path": {
+      "total": 5,
+      "fp": 5,
+      "tn": 0
+    }
+  },
+  "feature_importances": {
+    "is_https": 0.4167,
+    "path_length": 0.2801,
+    "digit_count": 0.1109,
+    "url_length": 0.0821,
+    "special_char_count": 0.0283,
+    "subdomain_count": 0.0256,
+    "host_length": 0.0241,
+    "hyphen_count": 0.0189,
+    "dot_count": 0.0126,
+    "query_length": 0.0007,
+    "has_at_symbol": 0.0001,
+    "has_ip_host": 0.0
+  },
+  "predictions": [
+    {
+      "url": "https://www.polban.ac.id",
+      "group": ".ac.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0
+    },
+    {
+      "url": "https://www.polban.ac.id/akademik",
+      "group": ".ac.id",
+      "has_path": true,
+      "path_length": 9,
+      "predicted_label": "PHISHING_FP",
+      "phishing_probability": 1.0
+    },
+    {
+      "url": "https://www.itb.ac.id",
+      "group": ".ac.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0
+    },
+    {
+      "url": "https://www.itb.ac.id/pendidikan",
+      "group": ".ac.id",
+      "has_path": true,
+      "path_length": 11,
+      "predicted_label": "PHISHING_FP",
+      "phishing_probability": 1.0
+    },
+    {
+      "url": "https://www.ui.ac.id",
+      "group": ".ac.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.014
+    },
+    {
+      "url": "https://www.ugm.ac.id",
+      "group": ".ac.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0
+    },
+    {
+      "url": "https://www.ugm.ac.id/id/berita",
+      "group": ".ac.id",
+      "has_path": true,
+      "path_length": 10,
+      "predicted_label": "PHISHING_FP",
+      "phishing_probability": 1.0
+    },
+    {
+      "url": "https://www.its.ac.id",
+      "group": ".ac.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0
+    },
+    {
+      "url": "https://www.unpad.ac.id",
+      "group": ".ac.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0
+    },
+    {
+      "url": "https://www.upi.edu",
+      "group": ".ac.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0012
+    },
+    {
+      "url": "https://oss.go.id",
+      "group": ".go.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "PHISHING_FP",
+      "phishing_probability": 0.6345
+    },
+    {
+      "url": "https://oss.go.id/informasi",
+      "group": ".go.id",
+      "has_path": true,
+      "path_length": 10,
+      "predicted_label": "PHISHING_FP",
+      "phishing_probability": 1.0
+    },
+    {
+      "url": "https://www.pajak.go.id",
+      "group": ".go.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0
+    },
+    {
+      "url": "https://www.ojk.go.id",
+      "group": ".go.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0
+    },
+    {
+      "url": "https://www.bi.go.id",
+      "group": ".go.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.014
+    },
+    {
+      "url": "https://www.komdigi.go.id",
+      "group": ".go.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0057
+    },
+    {
+      "url": "https://www.bssn.go.id",
+      "group": ".go.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0
+    },
+    {
+      "url": "https://www.kemendag.go.id",
+      "group": ".go.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0
+    },
+    {
+      "url": "https://www.kemenkopukm.go.id",
+      "group": ".go.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0043
+    },
+    {
+      "url": "https://www.bandung.go.id",
+      "group": ".go.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0057
+    },
+    {
+      "url": "https://bri.co.id",
+      "group": ".co.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "PHISHING_FP",
+      "phishing_probability": 0.6345
+    },
+    {
+      "url": "https://www.bca.co.id",
+      "group": ".co.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0
+    },
+    {
+      "url": "https://www.bca.co.id/id/individu",
+      "group": ".co.id",
+      "has_path": true,
+      "path_length": 12,
+      "predicted_label": "PHISHING_FP",
+      "phishing_probability": 1.0
+    },
+    {
+      "url": "https://www.bankmandiri.co.id",
+      "group": ".co.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0043
+    },
+    {
+      "url": "https://www.bni.co.id",
+      "group": ".co.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0
+    },
+    {
+      "url": "https://shopee.co.id",
+      "group": ".co.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "PHISHING_FP",
+      "phishing_probability": 0.6307
+    },
+    {
+      "url": "https://www.lazada.co.id",
+      "group": ".co.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0
+    },
+    {
+      "url": "https://www.telkom.co.id",
+      "group": ".co.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0
+    },
+    {
+      "url": "https://www.pertamina.com",
+      "group": ".co.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.003
+    },
+    {
+      "url": "https://www.pln.co.id",
+      "group": ".co.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0
+    },
+    {
+      "url": "https://www.tokopedia.com",
+      "group": ".com/.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.003
+    },
+    {
+      "url": "https://seller.tokopedia.com",
+      "group": ".com/.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0038
+    },
+    {
+      "url": "https://www.bukalapak.com",
+      "group": ".com/.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.003
+    },
+    {
+      "url": "https://www.blibli.com",
+      "group": ".com/.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0029
+    },
+    {
+      "url": "https://www.gojek.com",
+      "group": ".com/.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0032
+    },
+    {
+      "url": "https://www.traveloka.com",
+      "group": ".com/.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.003
+    },
+    {
+      "url": "https://www.tiket.com",
+      "group": ".com/.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0032
+    },
+    {
+      "url": "https://www.posindonesia.co.id",
+      "group": ".com/.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0
+    },
+    {
+      "url": "https://www.jne.co.id",
+      "group": ".com/.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0
+    },
+    {
+      "url": "https://www.kompas.com",
+      "group": ".com/.id",
+      "has_path": false,
+      "path_length": 0,
+      "predicted_label": "LEGITIMATE_TN",
+      "phishing_probability": 0.0029
+    }
+  ]
+}

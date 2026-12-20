@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "description": "Daftar domain resmi terverifikasi untuk modul rekomendasi PhishGuard AI. Dipisahkan secara tegas dari model klasifikasi phishing.",
+    "policy": "Rekomendasi hanya ditampilkan jika identitas layanan cocok jelas dengan entri terverifikasi. Tidak ada tebakan model dan tidak ada pengalihan otomatis."
+  },
+  "entries": [
+    {
+      "service_id": "polban",
+      "service_name": "Politeknik Negeri Bandung (POLBAN)",
+      "official_domain": "polban.ac.id",
+      "official_url": "https://www.polban.ac.id",
+      "aliases": ["polban", "politeknik-negeri-bandung", "akademik-polban"],
+      "verification_source": "Portal resmi institusi pendidikan tinggi (.ac.id) Politeknik Negeri Bandung"
+    },
+    {
+      "service_id": "bri",
+      "service_name": "Bank Rakyat Indonesia (BRI)",
+      "official_domain": "bri.co.id",
+      "official_url": "https://bri.co.id",
+      "aliases": ["bri", "brimo", "bankbri", "ib-bri"],
+      "verification_source": "Situs resmi PT Bank Rakyat Indonesia (Persero) Tbk dan direktori OJK"
+    },
+    {
+      "service_id": "bca",
+      "service_name": "Bank Central Asia (BCA)",
+      "official_domain": "bca.co.id",
+      "official_url": "https://www.bca.co.id",
+      "aliases": ["bca", "klikbca", "mybca", "bankbca"],
+      "verification_source": "Situs resmi PT Bank Central Asia Tbk dan direktori OJK"
+    },
+    {
+      "service_id": "mandiri",
+      "service_name": "Bank Mandiri",
+      "official_domain": "bankmandiri.co.id",
+      "official_url": "https://www.bankmandiri.co.id",
+      "aliases": ["mandiri", "livin", "bankmandiri"],
+      "verification_source": "Situs resmi PT Bank Mandiri (Persero) Tbk dan direktori OJK"
+    },
+    {
+      "service_id": "tokopedia",
+      "service_name": "Tokopedia",
+      "official_domain": "tokopedia.com",
+      "official_url": "https://www.tokopedia.com",
+      "aliases": ["tokopedia", "tokped", "seller-tokopedia"],
+      "verification_source": "Situs resmi PT Tokopedia"
+    },
+    {
+      "service_id": "shopee",
+      "service_name": "Shopee Indonesia",
+      "official_domain": "shopee.co.id",
+      "official_url": "https://shopee.co.id",
+      "aliases": ["shopee", "shopeepay", "seller-shopee"],
+      "verification_source": "Situs resmi PT Shopee International Indonesia"
+    },
+    {
+      "service_id": "oss_umkm",
+      "service_name": "OSS Perizinan Berusaha (Kementerian Investasi)",
+      "official_domain": "oss.go.id",
+      "official_url": "https://oss.go.id",
+      "aliases": ["oss", "nib-oss", "oss-go-id"],
+      "verification_source": "Portal resmi pemerintah Republik Indonesia (.go.id)"
+    }
+  ]
+}

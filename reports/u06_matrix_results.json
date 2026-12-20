@@ -1,0 +1,167 @@
+{
+  "scope": "local controlled endpoints only; no public network contacted",
+  "baseline": {
+    "mode": "baseline",
+    "repeats_per_kind": 3,
+    "requests_by_type": {
+      "document": 12,
+      "image": 3,
+      "script": 3,
+      "fetch": 6
+    },
+    "external_attempted": 18,
+    "external_blocked": 0,
+    "external_succeeded": 12,
+    "blocked_requests": [],
+    "successful_out_of_allowlist_responses": [
+      {
+        "url": "http://127.0.0.1:5169/image.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:5169/script.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:5169/frame",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:5169/redirect-target",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:5169/image.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:5169/script.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:5169/frame",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:5169/redirect-target",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:5169/image.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:5169/script.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:5169/frame",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:5169/redirect-target",
+        "status": 200
+      }
+    ]
+  },
+  "guarded": {
+    "mode": "guarded",
+    "repeats_per_kind": 3,
+    "requests_by_type": {
+      "document": 9,
+      "image": 3,
+      "script": 3,
+      "fetch": 6
+    },
+    "external_attempted": 18,
+    "external_blocked": 18,
+    "external_succeeded": 0,
+    "blocked_requests": [
+      {
+        "url": "http://127.0.0.1:5169/image.png",
+        "resource_type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:5169/script.js",
+        "resource_type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:5169/xhr",
+        "resource_type": "fetch"
+      },
+      {
+        "url": "http://127.0.0.1:5169/frame",
+        "resource_type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:5169/xhr",
+        "resource_type": "fetch"
+      },
+      {
+        "url": "http://127.0.0.1:5169/redirect-target",
+        "resource_type": "document",
+        "reason": "external_redirect"
+      },
+      {
+        "url": "http://127.0.0.1:5169/image.png",
+        "resource_type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:5169/script.js",
+        "resource_type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:5169/xhr",
+        "resource_type": "fetch"
+      },
+      {
+        "url": "http://127.0.0.1:5169/frame",
+        "resource_type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:5169/xhr",
+        "resource_type": "fetch"
+      },
+      {
+        "url": "http://127.0.0.1:5169/redirect-target",
+        "resource_type": "document",
+        "reason": "external_redirect"
+      },
+      {
+        "url": "http://127.0.0.1:5169/image.png",
+        "resource_type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:5169/script.js",
+        "resource_type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:5169/xhr",
+        "resource_type": "fetch"
+      },
+      {
+        "url": "http://127.0.0.1:5169/frame",
+        "resource_type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:5169/xhr",
+        "resource_type": "fetch"
+      },
+      {
+        "url": "http://127.0.0.1:5169/redirect-target",
+        "resource_type": "document",
+        "reason": "external_redirect"
+      }
+    ],
+    "successful_out_of_allowlist_responses": []
+  },
+  "baseline_probe_received": {
+    "image.png": 3,
+    "script.js": 3,
+    "xhr": 6,
+    "frame": 3,
+    "redirect-target": 3
+  },
+  "guarded_probe_received": {},
+  "repeat_test_pass": true
+}

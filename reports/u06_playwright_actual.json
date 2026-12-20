@@ -1,0 +1,19 @@
+{
+  "allowed_local_requests": 3,
+  "external_requests_attempted": 2,
+  "external_requests_blocked": 2,
+  "external_requests_succeeded": 1,
+  "blocked_urls": [
+    "https://example.com/subresource-test.png",
+    "https://example.com/s.js"
+  ],
+  "allowed_urls": [
+    "http://127.0.0.1:5050/resmi",
+    "http://127.0.0.1:5050/uji-eksternal",
+    "http://127.0.0.1:5050/redirect-eksternal"
+  ],
+  "screenshots": [
+    "ss_local_resmi.png",
+    "ss_local_u06_uji_eksternal.png"
+  ]
+}

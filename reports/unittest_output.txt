@@ -1,0 +1,24 @@
+﻿python : test_u01_empty_or_invalid_url_rejected (test_scenarios.TestPhishGuardScenarios.test_u01_empty_or_invalid_url_rejected) ... ok
+At line:1 char:1
++ python -m unittest discover -s tests -v 2>&1 | Out-File -Encoding utf ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_u01_empty_...ejected) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_u02_phishing_warning_before_navigation_and_sequence_log (test_scenarios.TestPhishGuardScenarios.test_u02_phishing_warning_before_navigation_and_sequence_log)
+U02: Verifikasi peringatan sebelum navigasi pada 10 URL phishing berbeda. ... ok
+test_u03_legitimate_status_without_safety_guarantee (test_scenarios.TestPhishGuardScenarios.test_u03_legitimate_status_without_safety_guarantee) ... ok
+test_u04_model_failure_enforces_fail_closed (test_scenarios.TestPhishGuardScenarios.test_u04_model_failure_enforces_fail_closed)
+U04: Verifikasi fail-closed pada 3 mode kegagalan (hilang, rusak, galat ekstraksi fitur). ... ok
+test_u05_user_cancellation_logged_safely (test_scenarios.TestPhishGuardScenarios.test_u05_user_cancellation_logged_safely) ... ok
+test_u06_localhost_whitelist_blocks_external_and_redirects (test_scenarios.TestPhishGuardScenarios.test_u06_localhost_whitelist_blocks_external_and_redirects) ... ok
+test_u06_redirect_handler_rejects_external_location (test_scenarios.TestPhishGuardScenarios.test_u06_redirect_handler_rejects_external_location) ... ok
+test_u07_verified_domain_recommendation_no_guessing (test_scenarios.TestPhishGuardScenarios.test_u07_verified_domain_recommendation_no_guessing) ... ok
+test_u08_model_evaluation_metrics_and_95pct_target (test_scenarios.TestPhishGuardScenarios.test_u08_model_evaluation_metrics_and_95pct_target) ... ok
+test_u09_sensitive_query_and_token_redacted_in_log (test_scenarios.TestPhishGuardScenarios.test_u09_sensitive_query_and_token_redacted_in_log)
+U09: Verifikasi redaksi 6 pola data sensitif (token, password, otp, session, email, fragment+cred). ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.030s
+
+OK
